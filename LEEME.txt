@@ -1,0 +1,8 @@
+CÓMO OBTENER EL APK (sin instalar nada en tu PC)
+1. Crea un repositorio nuevo en github.com y sube TODO el contenido de esta carpeta
+   (incluida la carpeta oculta .github).
+2. Entra a la pestaña "Actions" -> "Build APK" (se ejecuta solo al subir; tarda ~3-5 min).
+3. Abre la ejecución terminada -> abajo en "Artifacts" descarga "StreamOX-apk" (zip con app-debug.apk).
+4. Pasa el APK al celular, ábrelo y permite "instalar apps desconocidas".
+
+CON ANDROID STUDIO: File > Open esta carpeta > Build > Build APK(s).
